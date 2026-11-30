@@ -1,6 +1,6 @@
 # PHP Code Smells
 
-- [Incomplete Library Class](./incomplete-library-class/README.md)
+- [Incomplete Library Class](./incomplete-library-class/)
 
 ### Research and Attribution
 
