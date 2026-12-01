@@ -60,7 +60,6 @@ $meetingScheduler = new MeetingScheduler($calendar);
 
 $sunday = new Carbon('2026-09-27');
 
-
 printf(
     "Can schedule event: %s\n",
     $eventScheduler->canSchedule($sunday) ? 'yes' : 'no'

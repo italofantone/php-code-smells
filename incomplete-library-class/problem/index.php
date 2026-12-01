@@ -36,5 +36,12 @@ function canScheduleMeeting(Carbon $date): bool
 
 $sunday = new Carbon('2026-09-27');
 
-printf("Can schedule event: %s\n",    (canScheduleEvent($sunday)    ? 'yes' : 'no'));
-printf("Can schedule meeting: %s\n",  (canScheduleMeeting($sunday)  ? 'yes' : 'no'));
+printf(
+    "Can schedule event: %s\n",
+    canScheduleEvent($sunday) ? 'yes' : 'no'
+);
+
+printf(
+    "Can schedule meeting: %s\n",
+    canScheduleMeeting($sunday) ? 'yes' : 'no'
+);
