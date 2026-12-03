@@ -7,8 +7,6 @@
 
 ### Running the Examples
 
-Navigate to the corresponding topic directory and run the PHP script using the command:
-
 ```bash
 php problem/index.php
 

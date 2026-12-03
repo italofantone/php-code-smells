@@ -1,6 +1,7 @@
 # PHP Code Smells
 
 - [Incomplete Library Class](./incomplete-library-class/)
+- [Shotgun Surgery](./shotgun-surgery/)
 
 ### Research and Attribution
 
